@@ -1,3 +1,6 @@
-- 雑なイメージ
+- 用途
+    - [[Static web page]]
+        - をgenerateする用
+- 例
     - [[Quartz 4]]
-    - GitHub Pages でデフォルトで使われる Jekyll
+    - [[Jekyll]]
